@@ -1,7 +1,7 @@
 // English copy. es.js mirrors these keys one to one.
 export default {
     meta: {
-        title: "Martin Pacheco — Software Engineer",
+        title: "Martin Pacheco — Full Stack Software Engineer",
         description:
             "Martin Pacheco, Full Stack Software Engineer in Buenos Aires. Building web platforms, APIs and desktop apps end to end since 2010. Open to senior and lead roles, remote or hybrid."
     },

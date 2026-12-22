@@ -1,7 +1,7 @@
 // Spanish copy. Same keys as en.js.
 export default {
     meta: {
-        title: "Martin Pacheco — Ingeniero de software",
+        title: "Martin Pacheco — Ingeniero de software full stack",
         description:
             "Martin Pacheco, ingeniero de software full stack en Buenos Aires. Construyo plataformas web, APIs y aplicaciones de escritorio de punta a punta desde 2010. Abierto a roles senior y de liderazgo, remotos o híbridos."
     },
