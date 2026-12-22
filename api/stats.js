@@ -1,5 +1,5 @@
-const { timingSafeEqual } = require("crypto");
-const { supabase, todayISO } = require("./_supabase");
+import { timingSafeEqual } from "node:crypto";
+import { supabase, todayISO } from "./_supabase.js";
 
 const STATS_TOKEN = process.env.STATS_TOKEN || "";
 const PAGE_SIZE = 1000; // Supabase caps each response at 1000 rows by default.
@@ -32,7 +32,7 @@ function countBy(items, key) {
     return counts;
 }
 
-module.exports = async function handler(req, res) {
+export default async function handler(req, res) {
     const auth = req.headers.authorization || "";
     const token = auth.startsWith("Bearer ") ? auth.slice(7) : req.query.token;
 
@@ -62,4 +62,4 @@ module.exports = async function handler(req, res) {
         console.error(err);
         return res.status(500).json({ error: "Could not load stats" });
     }
-};
+}
