@@ -29,6 +29,7 @@ export default {
         projects: {
             rniMonitor: {
                 status: "Pre-production",
+                imageAlt: "RNI Monitor: survey map of Buenos Aires with the NBM-550 meter and GPS connected",
                 description:
                     "Desktop app for radiation field surveys across Argentina. It reads measurement hardware, plots results on a map, keeps data encrypted on disk and syncs when the connection comes back. It's replacing AutoMap RNI for about 50 field technicians."
             },

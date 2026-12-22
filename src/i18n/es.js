@@ -29,6 +29,7 @@ export default {
         projects: {
             rniMonitor: {
                 status: "Preproducción",
+                imageAlt: "RNI Monitor: mapa de recorrido de Buenos Aires con el medidor NBM-550 y el GPS conectados",
                 description:
                     "Aplicación de escritorio para mediciones de radiación en campo en todo el país. Lee los equipos de medición, muestra los resultados en un mapa, guarda los datos cifrados y sincroniza cuando vuelve la conexión. Está reemplazando a AutoMap RNI para unos 50 técnicos de campo."
             },

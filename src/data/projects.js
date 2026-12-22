@@ -4,6 +4,7 @@ export const FEATURED = {
     key: "rniMonitor",
     year: "2026",
     name: "RNI Monitor",
+    image: { src: "/rni-monitor.jpg", width: 1280, height: 688 },
     tech: ["Electron", "React", "TypeScript", "Node.js", "Leaflet", "SQLite"],
     links: [{ label: "viewSource", href: "https://github.com/martinlpc/nir-monitor" }]
 };

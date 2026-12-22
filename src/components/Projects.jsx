@@ -30,6 +30,15 @@ export default function Projects() {
                     <Links links={FEATURED.links} className="mt-6 justify-center text-link-dark lg:justify-start" />
                 </div>
                 <div>
+                    <img
+                        src={FEATURED.image.src}
+                        width={FEATURED.image.width}
+                        height={FEATURED.image.height}
+                        alt={text[FEATURED.key].imageAlt}
+                        loading="lazy"
+                        decoding="async"
+                        className="mx-auto mb-5 h-auto w-full max-w-3xl rounded-xl ring-1 ring-white/10"
+                    />
                     <SpectrumTrace className="mx-auto max-w-3xl" />
                     <p className="mt-5 text-[13px] text-subtle">{FEATURED.tech.join(" · ")}</p>
                 </div>
