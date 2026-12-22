@@ -1,4 +1,4 @@
-const { supabase, todayISO } = require("./_supabase");
+import { supabase, todayISO } from "./_supabase.js";
 
 // Vercel geolocates every request and sends the ISO 3166-1 alpha-2 code
 // (e.g. "AR"). Only the code is stored, never the IP. Missing locally.
@@ -7,7 +7,7 @@ function countryFrom(req) {
     return typeof code === "string" && /^[A-Z]{2}$/.test(code) ? code : null;
 }
 
-module.exports = async function handler(req, res) {
+export default async function handler(req, res) {
     if (req.method !== "POST") {
         return res.status(405).json({ error: "Method not allowed" });
     }
@@ -39,4 +39,4 @@ module.exports = async function handler(req, res) {
         console.error(err);
         return res.status(500).json({ error: "Could not record visit" });
     }
-};
+}

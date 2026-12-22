@@ -31,4 +31,4 @@ function todayISO() {
     }).format(new Date());
 }
 
-module.exports = { supabase, todayISO };
+export { supabase, todayISO };
