@@ -68,7 +68,7 @@ export default {
             { area: "Data", items: "PostgreSQL, MongoDB, SQLite, Prisma, Firebase" },
             { area: "Desktop", items: "Electron, VB.NET, GPS and spectrum analyzer integration" },
             { area: "Cloud & DevOps", items: "AWS, Terraform, Kubernetes, Docker, GitHub Actions, Vercel" },
-            { area: "Tooling", items: "Git, AI coding agents" }
+            { area: "Tooling", items: "Git, AI coding agents, MCPs" }
         ]
     },
     about: {
