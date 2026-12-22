@@ -8,6 +8,8 @@ export default {
     nav: {
         label: "Sections",
         language: "Language",
+        toDark: "Switch to dark mode",
+        toLight: "Switch to light mode",
         work: "Work",
         experience: "Experience",
         about: "About",
@@ -72,7 +74,8 @@ export default {
             },
             {
                 title: "What I'm looking for",
-                text: "A senior or lead role, remote or hybrid. I've spent years close to hardware, and I'd like my next product to be on the web."
+                text: "A senior or lead role, remote or hybrid. I've spent years close to hardware, and I'd like my next product to be on the web.",
+                english: "English C2 · EF SET certificate"
             }
         ]
     },

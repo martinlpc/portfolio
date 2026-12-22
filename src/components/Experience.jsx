@@ -18,7 +18,7 @@ export default function Experience() {
             </dl>
             <Reveal as="ul" className="mt-14 divide-y divide-line overflow-hidden rounded-[20px] border border-line">
                 {t.experience.roles.map(({ role, org, period }) => (
-                    <li key={role} className="flex flex-wrap justify-between gap-x-4 gap-y-1 bg-white px-7 py-6">
+                    <li key={role} className="flex flex-wrap justify-between gap-x-4 gap-y-1 bg-page px-7 py-6">
                         <span className="text-[19px] font-semibold">{role}</span>
                         <span className="text-[17px] text-muted">{org} · {period}</span>
                     </li>

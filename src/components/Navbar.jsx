@@ -3,6 +3,7 @@ import { NAV } from "../data/profile.js";
 import { useActiveSection } from "../hooks/useActiveSection.js";
 import { useLanguage } from "../i18n/LanguageProvider.jsx";
 import LanguageSwitch from "./LanguageSwitch.jsx";
+import ThemeToggle from "./ThemeToggle.jsx";
 
 export default function Navbar() {
     const { t } = useLanguage();
@@ -25,9 +26,9 @@ export default function Navbar() {
 
     return (
         <header className="sticky top-0 z-10 bg-[#161617]/80 backdrop-blur-xl backdrop-saturate-[1.8]">
-            <div className="mx-auto flex h-11 max-w-5xl items-center justify-between gap-2 px-3 min-[375px]:gap-3 min-[375px]:px-4 sm:gap-4 sm:px-6">
-                <a href="#top" className="hidden shrink-0 text-sm font-semibold whitespace-nowrap text-surface sm:inline">Martin Pacheco</a>
-                <nav ref={navRef} aria-label={t.nav.label} className="relative ml-auto flex gap-0.5 text-[11px] min-[400px]:text-xs sm:gap-1">
+            <div className="mx-auto flex h-11 max-w-5xl items-center justify-between gap-1 px-2 min-[375px]:gap-1.5 min-[375px]:px-3 sm:gap-4 sm:px-6">
+                <a href="#top" className="hidden shrink-0 text-sm font-semibold whitespace-nowrap text-[#f5f5f7] sm:inline">Martin Pacheco</a>
+                <nav ref={navRef} aria-label={t.nav.label} className="relative ml-auto flex min-[340px]:gap-0.5 text-[11px] min-[400px]:text-xs sm:gap-1">
                     <span
                         aria-hidden="true"
                         className="absolute inset-y-0 rounded-full bg-white/15 transition-[left,width,opacity] duration-300 ease-out motion-reduce:transition-none"
@@ -41,7 +42,7 @@ export default function Navbar() {
                                 ref={(el) => { linkRefs.current[id] = el; }}
                                 href={`#${id}`}
                                 aria-current={isActive ? "location" : undefined}
-                                className={`relative rounded-full px-0.5 py-1 whitespace-nowrap transition-colors min-[375px]:px-1.5 min-[430px]:px-2.5 sm:px-3 ${isActive ? "text-white" : "text-[#d2d2d7] hover:text-white"}`}
+                                className={`relative rounded-full px-0.5 py-1 whitespace-nowrap transition-colors min-[375px]:px-1 min-[430px]:px-1.5 sm:px-3 ${isActive ? "text-white" : "text-[#d2d2d7] hover:text-white"}`}
                             >
                                 {t.nav[id]}
                             </a>
@@ -49,6 +50,7 @@ export default function Navbar() {
                     })}
                 </nav>
                 <LanguageSwitch />
+                <ThemeToggle />
             </div>
         </header>
     );

@@ -17,7 +17,7 @@ export default function LanguageSwitch() {
                     aria-label={name}
                     aria-pressed={lang === code}
                     onClick={() => setLang(code)}
-                    className={`cursor-pointer rounded-full px-1.5 py-0.5 transition-colors min-[375px]:px-2 focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-accent ${lang === code ? "bg-white text-[#161617]" : "text-[#d2d2d7] hover:text-white"}`}
+                    className={`cursor-pointer rounded-full px-[3px] py-0.5 transition-colors min-[340px]:px-1 min-[375px]:px-1.5 sm:px-2 focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-accent ${lang === code ? "bg-white text-[#161617]" : "text-[#d2d2d7] hover:text-white"}`}
                 >
                     {label}
                 </button>

@@ -8,6 +8,8 @@ export default {
     nav: {
         label: "Secciones",
         language: "Idioma",
+        toDark: "Cambiar a modo oscuro",
+        toLight: "Cambiar a modo claro",
         work: "Proyectos",
         experience: "Experiencia",
         about: "Sobre mí",
@@ -72,7 +74,8 @@ export default {
             },
             {
                 title: "Qué busco",
-                text: "Un rol senior o de liderazgo, remoto o híbrido. Pasé años cerca del hardware y quiero que mi próximo producto sea web."
+                text: "Un rol senior o de liderazgo, remoto o híbrido. Pasé años cerca del hardware y quiero que mi próximo producto sea web.",
+                english: "Inglés C2 · certificado EF SET"
             }
         ]
     },

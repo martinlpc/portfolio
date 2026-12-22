@@ -4,6 +4,8 @@
 @theme {
     --font-sans: "Inter", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
 
+    --color-page: #ffffff;
+    --color-feature: #000000; /* the RNI Monitor card */
     --color-ink: #1d1d1f;
     --color-ink-2: #424245;
     --color-muted: #6e6e73;
@@ -17,6 +19,19 @@
     --color-rf: #ff7a4d;
 }
 
+/* Dark palette. data-theme is set before render by the inline script in index.html. */
+:root[data-theme="dark"] {
+    color-scheme: dark;
+    --color-page: #000000;
+    --color-feature: #1c1c1e;
+    --color-ink: #f5f5f7;
+    --color-ink-2: #d2d2d7;
+    --color-muted: #a1a1a6;
+    --color-surface: #1c1c1e;
+    --color-line: #38383a;
+    --color-link: #2997ff;
+}
+
 @layer base {
     html {
         scroll-padding-top: 3.5rem; /* keeps keyboard focus clear of the sticky navbar */
@@ -27,7 +42,7 @@
     }
 
     body {
-        @apply bg-white font-sans text-ink antialiased;
+        @apply bg-page font-sans text-ink antialiased;
     }
 
     ::selection {

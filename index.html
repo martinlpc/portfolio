@@ -6,6 +6,15 @@
     <title>Martin Pacheco — Software Engineer</title>
     <meta name="description" content="Martin Pacheco — Full Stack Software Engineer in Buenos Aires. Designing and building web platforms, APIs and desktop apps end to end since 2010.">
     <meta name="theme-color" content="#f5f5f7">
+    <!-- Theme before first paint (no light flash on dark systems). Keep in step with src/lib/theme.js. -->
+    <script>
+        (function () {
+            var theme = null;
+            try { theme = localStorage.getItem("mp_theme"); } catch (e) {}
+            if (theme !== "dark" && theme !== "light") theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+            document.documentElement.dataset.theme = theme;
+        })();
+    </script>
 
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://martin-pacheco.vercel.app/">

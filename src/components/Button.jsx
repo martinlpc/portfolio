@@ -1,7 +1,7 @@
 // Apple-style pill link. variant: "filled" | "outline".
 const STYLES = {
     filled: "bg-accent text-white hover:bg-accent-hover",
-    outline: "border border-accent text-accent hover:bg-accent hover:text-white"
+    outline: "border border-link text-link hover:border-accent hover:bg-accent hover:text-white"
 };
 
 export default function Button({ variant = "filled", className = "", ...props }) {
