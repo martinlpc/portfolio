@@ -33,6 +33,11 @@ export default {
                 description:
                     "Aplicación de escritorio para mediciones de radiación en campo en todo el país. Lee los equipos de medición, muestra los resultados en un mapa, guarda los datos cifrados y sincroniza cuando vuelve la conexión. Está reemplazando a AutoMap RNI para unos 50 técnicos de campo."
             },
+            labDb: {
+                status: "En desarrollo",
+                description:
+                    "Sistema web para registrar las tareas, el personal y el inventario de un laboratorio, con fotos, documentos y reportes. Roles de usuario, verificación en dos pasos y auditoría de cambios. Se usa desde celular y PC."
+            },
             oeisis: {
                 status: "Live",
                 description:
@@ -59,7 +64,7 @@ export default {
         stackTitle: "Stack.",
         stack: [
             { area: "Backend", items: "Node.js, Express, Python, Django, APIs REST, JWT" },
-            { area: "Frontend", items: "React, TypeScript, JavaScript, HTML, CSS, Tailwind" },
+            { area: "Frontend", items: "React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind" },
             { area: "Datos", items: "PostgreSQL, MongoDB, SQLite, Prisma, Firebase" },
             { area: "Escritorio", items: "Electron, VB.NET, integración con GPS y analizadores de espectro" },
             { area: "Cloud y DevOps", items: "AWS, Terraform, Kubernetes, Docker, GitHub Actions, Vercel" },

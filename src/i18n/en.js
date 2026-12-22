@@ -33,6 +33,11 @@ export default {
                 description:
                     "Desktop app for radiation field surveys across Argentina. It reads measurement hardware, plots results on a map, keeps data encrypted on disk and syncs when the connection comes back. It's replacing AutoMap RNI for about 50 field technicians."
             },
+            labDb: {
+                status: "In development",
+                description:
+                    "Web system that tracks a laboratory's tasks, staff and inventory, with photos, documents and reports. User roles, two-factor sign-in and a change audit log. Works on phone and desktop."
+            },
             oeisis: {
                 status: "Live",
                 description:
@@ -59,7 +64,7 @@ export default {
         stackTitle: "The stack.",
         stack: [
             { area: "Backend", items: "Node.js, Express, Python, Django, REST APIs, JWT" },
-            { area: "Frontend", items: "React, TypeScript, JavaScript, HTML, CSS, Tailwind" },
+            { area: "Frontend", items: "React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind" },
             { area: "Data", items: "PostgreSQL, MongoDB, SQLite, Prisma, Firebase" },
             { area: "Desktop", items: "Electron, VB.NET, GPS and spectrum analyzer integration" },
             { area: "Cloud & DevOps", items: "AWS, Terraform, Kubernetes, Docker, GitHub Actions, Vercel" },

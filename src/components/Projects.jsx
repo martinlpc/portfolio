@@ -44,7 +44,7 @@ export default function Projects() {
                 </div>
             </Reveal>
 
-            <div className="mt-5 grid gap-5 md:grid-cols-2">
+            <div className="mt-5 grid gap-5 lg:grid-cols-3">
                 {PROJECTS.map((p, i) => (
                     <Reveal as="article" key={p.key} delay={i * 100} className="flex flex-col gap-2.5 rounded-[28px] bg-surface px-8 py-10 text-center">
                         <p className="text-[13px] font-semibold text-muted">{p.year} · {text[p.key].status}</p>

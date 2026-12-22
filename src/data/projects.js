@@ -11,6 +11,13 @@ export const FEATURED = {
 
 export const PROJECTS = [
     {
+        key: "labDb",
+        year: "2026",
+        name: "Laboratorio DB",
+        tech: ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "Docker"],
+        links: []
+    },
+    {
         key: "oeisis",
         year: "2025",
         name: "Oeisis",
