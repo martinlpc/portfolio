@@ -1,10 +1,12 @@
 import { EMAIL, GITHUB, LINKEDIN, RESUME } from "../data/profile.js";
 import Button from "./Button.jsx";
 import ExternalLink from "./ExternalLink.jsx";
+import Reveal from "./Reveal.jsx";
 
 export default function Contact() {
     return (
         <section id="contact" className="mt-24 bg-surface px-6 py-24 text-center sm:mt-30">
+            <Reveal>
             <h2 className="text-5xl font-bold tracking-[-0.04em] sm:text-[64px]">Say hello.</h2>
             <p className="mt-4 mb-8 text-xl text-muted sm:text-[21px]">
                 Open to Software Engineering and Full Stack roles, any domain.
@@ -16,6 +18,7 @@ export default function Contact() {
                 <ExternalLink href={GITHUB} className="hover:underline">GitHub</ExternalLink>
                 <ExternalLink href={LINKEDIN} className="hover:underline">LinkedIn</ExternalLink>
             </p>
+            </Reveal>
         </section>
     );
 }
