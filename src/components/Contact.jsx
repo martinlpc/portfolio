@@ -1,33 +1,21 @@
-import { EMAIL, GITHUB, LINKEDIN } from "../data/profile.js";
-import DefinitionList from "./DefinitionList.jsx";
+import { EMAIL, GITHUB, LINKEDIN, RESUME } from "../data/profile.js";
+import Button from "./Button.jsx";
 import ExternalLink from "./ExternalLink.jsx";
-import Section from "./Section.jsx";
-
-const DETAILS = [
-    {
-        term: "Résumé",
-        value: <>
-            <a href="cv/Martin_Pacheco_Developer_2026_EN.pdf" download>English (PDF)</a>{", "}
-            <a href="cv/Martin_Pacheco_Developer_2026_ES.pdf" download lang="es">Español (PDF)</a>
-        </>
-    },
-    {
-        term: "Elsewhere",
-        value: <>
-            <ExternalLink href={GITHUB}>GitHub</ExternalLink>{", "}
-            <ExternalLink href={LINKEDIN}>LinkedIn</ExternalLink>
-        </>
-    },
-    { term: "Location", value: "Buenos Aires, Argentina (UTC−3)" }
-];
 
 export default function Contact() {
     return (
-        <Section id="contact" number="04" title="Contact">
-            <div className="contact">
-                <a className="contact-mail" href={`mailto:${EMAIL}`}>{EMAIL}</a>
-                <DefinitionList items={DETAILS} />
-            </div>
-        </Section>
+        <section id="contact" className="mt-24 bg-surface px-6 py-24 text-center sm:mt-30">
+            <h2 className="text-5xl font-bold tracking-[-0.04em] sm:text-[64px]">Say hello.</h2>
+            <p className="mt-4 mb-8 text-xl text-muted sm:text-[21px]">
+                Open to Software Engineering and Full Stack roles, any domain.
+            </p>
+            <Button href={`mailto:${EMAIL}`}>{EMAIL}</Button>
+            <p className="mt-7 flex flex-wrap justify-center gap-x-6 gap-y-2 text-[17px] text-link">
+                <a href={RESUME.en} download className="hover:underline">Résumé (EN)</a>
+                <a href={RESUME.es} download lang="es" className="hover:underline">Currículum (ES)</a>
+                <ExternalLink href={GITHUB} className="hover:underline">GitHub</ExternalLink>
+                <ExternalLink href={LINKEDIN} className="hover:underline">LinkedIn</ExternalLink>
+            </p>
+        </section>
     );
 }

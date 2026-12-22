@@ -4,7 +4,6 @@ import Footer from "./components/Footer.jsx";
 import Hero from "./components/Hero.jsx";
 import Navbar from "./components/Navbar.jsx";
 import Projects from "./components/Projects.jsx";
-import SpectrumTrace from "./components/SpectrumTrace.jsx";
 import Stack from "./components/Stack.jsx";
 
 export default function App() {
@@ -13,7 +12,6 @@ export default function App() {
             <Navbar />
             <main id="top">
                 <Hero />
-                <SpectrumTrace />
                 <Projects />
                 <Experience />
                 <Stack />
