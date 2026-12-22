@@ -9,7 +9,7 @@ export default function Contact() {
             <Reveal>
             <h2 className="text-5xl font-bold tracking-[-0.04em] sm:text-[64px]">Say hello.</h2>
             <p className="mt-4 mb-8 text-xl text-muted sm:text-[21px]">
-                Open to Software Engineering and Full Stack roles, any domain.
+                Open to senior and lead roles, remote or hybrid.
             </p>
             <Button href={`mailto:${EMAIL}`}>{EMAIL}</Button>
             <p className="mt-7 flex flex-wrap justify-center gap-x-6 gap-y-2 text-[17px] text-link">

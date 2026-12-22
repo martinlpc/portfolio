@@ -19,7 +19,7 @@
 
 @layer base {
     html {
-        scroll-padding-top: 3.5rem; /* for hash jumps; clicks use lib/anchorScroll.js */
+        scroll-padding-top: 3.5rem; /* keeps keyboard focus clear of the sticky navbar */
     }
 
     [tabindex="-1"]:focus {

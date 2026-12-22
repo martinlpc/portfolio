@@ -1,13 +1,14 @@
 import { METRICS, ROLES } from "../data/experience.js";
 import Reveal from "./Reveal.jsx";
 import Section from "./Section.jsx";
+import Stack from "./Stack.jsx";
 
 export default function Experience() {
     return (
-        <Section id="experience" title="Sixteen years. One regulator. Real stakes.">
+        <Section id="experience" title="Experience.">
             <dl className="grid gap-8 text-center sm:grid-cols-3">
                 {METRICS.map(({ value, label }, i) => (
-                    <Reveal key={label} delay={i * 100} className="flex flex-col-reverse">
+                    <Reveal key={label} delay={i * 100} className="flex flex-col-reverse justify-end">
                         <dt className="mt-1 text-[17px] text-muted">{label}</dt>
                         <dd className="text-[56px] leading-tight font-bold tracking-[-0.03em]">{value}</dd>
                     </Reveal>
@@ -21,6 +22,7 @@ export default function Experience() {
                     </li>
                 ))}
             </Reveal>
+            <Stack />
         </Section>
     );
 }

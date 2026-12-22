@@ -11,6 +11,6 @@ export const RESUME = {
 export const NAV = [
     { href: "#work", label: "Work" },
     { href: "#experience", label: "Experience" },
-    { href: "#stack", label: "Stack" },
+    { href: "#about", label: "About" },
     { href: "#contact", label: "Contact" }
 ];

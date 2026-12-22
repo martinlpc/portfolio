@@ -18,8 +18,9 @@ export default function Hero() {
                 Software, end to end.
             </Reveal>
             <Reveal as="p" delay={240} className="mx-auto mt-6 max-w-2xl text-pretty text-xl leading-snug text-muted sm:text-2xl">
-                Web platforms, APIs and desktop apps — from architecture and data model to the last pixel.
-                Full Stack Software Engineer in Buenos Aires since 2010.
+                I build web platforms, APIs and desktop apps, and I make the calls behind them: architecture,
+                data model and stack. Since 2010 at ENACOM, Argentina's communications regulator, often as the
+                sole technical lead.
             </Reveal>
             <Reveal delay={360} className="mt-9 flex flex-wrap justify-center gap-4">
                 <Button href="#work">See the work</Button>
