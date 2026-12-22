@@ -1,11 +1,19 @@
 import { STACK } from "../data/stack.js";
-import DefinitionList from "./DefinitionList.jsx";
-import Section from "./Section.jsx";
+import Reveal from "./Reveal.jsx";
 
+// Rendered at the end of the Experience section.
 export default function Stack() {
     return (
-        <Section id="stack" number="03" title="Stack">
-            <DefinitionList items={STACK.map(({ area, items }) => ({ term: area, value: items }))} />
-        </Section>
+        <div id="stack" className="mt-20 sm:mt-24">
+            <Reveal as="h3" className="text-center text-4xl font-bold tracking-[-0.03em]">The stack.</Reveal>
+            <dl className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+                {STACK.map(({ area, items }, i) => (
+                    <Reveal key={area} delay={(i % 3) * 100} className="rounded-[20px] bg-surface p-6">
+                        <dt className="text-[13px] font-semibold text-muted">{area}</dt>
+                        <dd className="mt-1.5 text-[17px] leading-snug">{items}</dd>
+                    </Reveal>
+                ))}
+            </dl>
+        </div>
     );
 }
