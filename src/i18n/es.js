@@ -14,6 +14,7 @@ export default {
         contact: "Contacto"
     },
     hero: {
+        role: "Full Stack Software Engineer · Buenos Aires", // kept in English in both languages
         portraitAlt: "Retrato de Martin Pacheco",
         title: "Software, de punta a punta.",
         lede:
