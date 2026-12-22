@@ -1,10 +1,2 @@
-export const METRICS = [
-    { value: "10M+", label: "georeferenced points processed" },
-    { value: "10+", label: "measurement instruments integrated" },
-    { value: "~50", label: "field technicians using my software" }
-];
-
-export const ROLES = [
-    { role: "Software Engineer", org: "ENACOM", period: "2018 – now" },
-    { role: "Software Developer", org: "ENACOM", period: "2010 – 2017" }
-];
+// Figures only; their labels live in src/i18n (experience.metrics, same order).
+export const METRIC_VALUES = ["10M+", "10+", "~50"];

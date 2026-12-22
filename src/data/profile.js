@@ -8,9 +8,5 @@ export const RESUME = {
     es: "/cv/Martin_Pacheco_Developer_2026_ES.pdf"
 };
 
-export const NAV = [
-    { href: "#work", label: "Work" },
-    { href: "#experience", label: "Experience" },
-    { href: "#about", label: "About" },
-    { href: "#contact", label: "Contact" }
-];
+// Section ids, in page order; labels live in src/i18n (nav.<id>).
+export const NAV = ["work", "experience", "about", "contact"];
