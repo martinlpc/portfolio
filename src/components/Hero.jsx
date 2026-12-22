@@ -1,5 +1,5 @@
 import { Fragment } from "react";
-import { AVATAR, RESUME } from "../data/profile.js";
+import { AVATAR, RESUME, ROLE } from "../data/profile.js";
 import { useLanguage } from "../i18n/LanguageProvider.jsx";
 import Button from "./Button.jsx";
 import Reveal from "./Reveal.jsx";
@@ -19,7 +19,7 @@ export default function Hero() {
             <p className="text-[21px] font-semibold">Martin Pacheco</p>
             <p className="mt-1 text-[15px] text-muted sm:text-[17px]">
                 {/* If it wraps, break at the dot, never inside a part. */}
-                {t.hero.role.split(" · ").map((part, i) => (
+                {ROLE.map((part, i) => (
                     <Fragment key={part}>
                         {i > 0 && " · "}
                         <span className="whitespace-nowrap">{part}</span>
